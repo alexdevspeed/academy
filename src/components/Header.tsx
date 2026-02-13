@@ -28,7 +28,6 @@ export default function Header() {
           </nav>
         </div>
         <div className="flex items-center gap-3">
-          <Link href="/admin" className="text-sm text-gray-400 hover:text-white transition hidden sm:block">Admin</Link>
           <a href="https://www.solcex.cc/en_US/login" className="text-sm text-gray-300 hover:text-white transition">Log In</a>
           <a href="https://www.solcex.cc/en_US/register" className="bg-solcex-purple hover:bg-solcex-purple-hover text-white text-sm px-4 py-2 rounded-lg transition">Sign Up</a>
           <button className="lg:hidden text-gray-400" onClick={() => setMenuOpen(!menuOpen)}>
