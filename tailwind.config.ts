@@ -5,8 +5,9 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        'solcex-purple': '#6842FF',
-        'solcex-purple-hover': '#5A38E0',
+        'solcex-purple': '#E91E90',
+        'solcex-purple-hover': '#D4187F',
+        'solcex-cyan': '#00E5BF',
         'dark-bg': '#0b0e11',
         'dark-card': '#1a1e23',
       },

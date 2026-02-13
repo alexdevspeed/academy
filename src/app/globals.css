@@ -21,11 +21,11 @@ body {
 .prose h2 { font-size: 1.5em; }
 .prose h3 { font-size: 1.25em; }
 .prose p { margin-bottom: 1em; }
-.prose a { color: #6842FF; text-decoration: underline; }
+.prose a { color: #E91E90; text-decoration: underline; }
 .prose ul, .prose ol { margin-left: 1.5em; margin-bottom: 1em; }
 .prose li { margin-bottom: 0.25em; }
 .prose code { background: #1a1e23; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
 .prose pre { background: #1a1e23; padding: 1em; border-radius: 8px; overflow-x: auto; margin-bottom: 1em; }
-.prose blockquote { border-left: 3px solid #6842FF; padding-left: 1em; margin-left: 0; color: #9ca3af; }
+.prose blockquote { border-left: 3px solid #E91E90; padding-left: 1em; margin-left: 0; color: #9ca3af; }
 .prose img { border-radius: 8px; margin: 1em 0; }
 .prose strong { color: #f3f4f6; }
