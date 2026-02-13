@@ -7,5 +7,5 @@
 
 [build.environment]
   NODE_VERSION = "20"
-  NEXT_PUBLIC_SUPABASE_URL = "https://xeagurnqwshrguytyctv.supabase.co"
-  NEXT_PUBLIC_SUPABASE_ANON_KEY = "sb_publishable_JH6Ry6ELDCJyy9XCc4J2pw_h1qXdA24"
+  NEXT_PUBLIC_SUPABASE_URL = "https://nowtvsozcfzyuksgejvl.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "sb_publishable_kAHzokSpSrn69DyP0ygWKA_4gCa_8GT"
